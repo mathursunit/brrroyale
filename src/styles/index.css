@@ -2862,6 +2862,11 @@ a:focus-visible {
     z-index: 1;
 }
 
+/* Keep the basemap subdued without recoloring markers or attribution. */
+[data-theme='dark'] .snow-map .leaflet-tile-pane {
+    filter: invert(1) hue-rotate(180deg) brightness(1.25) saturate(0.65);
+}
+
 /* Leaflet marker overrides */
 .snow-map-marker {
     background: transparent !important;

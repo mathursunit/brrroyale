@@ -47,12 +47,10 @@ const SnowMap = ({ dataset, onCityClick }) => {
     useEffect(() => {
         if (mapInstance.current) return; // Already initialized
 
-        // Dark-themed map tiles (CartoDB Dark Matter)
         const tileLayer = L.tileLayer(
-            'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',
+            'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
             {
-                attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a> &copy; <a href="https://carto.com/">CARTO</a>',
-                subdomains: 'abcd',
+                attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>',
                 maxZoom: 10,
             }
         );
