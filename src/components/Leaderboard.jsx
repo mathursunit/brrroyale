@@ -123,7 +123,7 @@ const Leaderboard = ({ dataset, setDataset, theme }) => {
         ? new Date(data.last_updated).toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })
         : '2026';
 
-    const lastColLabel = isHof ? 'Season' : (isSnow ? 'Last 24h' : 'Windchill');
+    const lastColLabel = isHof ? 'Season' : (isSnow ? 'Yesterday' : 'Date of low');
     const thirdColLabel = isSnow ? 'Total Snow' : 'Low Temp';
     const metricKey = isSnow ? 'total_snow' : 'lowest_temp';
     const metricUnit = isSnow ? '"' : '°F';
@@ -226,7 +226,8 @@ const Leaderboard = ({ dataset, setDataset, theme }) => {
                             <div className="live-indicator mb-2">
                                 <div className="live-dot"></div>
                                 <span>
-                                    Live: {lastUpdatedText}
+                                     {Date.now() - Date.parse(data.last_updated) > 172800000 ? 'Stale snapshot' : 'Refreshed'} {lastUpdatedText}
+                                    {' · '}Reports through {baseRankings.map(r => r.observed).sort()[0] || 'unavailable'}
                                 </span>
                             </div>
                         )}
@@ -403,7 +404,7 @@ const Leaderboard = ({ dataset, setDataset, theme }) => {
                                         <div className="flex flex-col">
                                             <span className="city-name-sm">{city.city}</span>
                                             <span className="city-state">
-                                                {isHof ? city.region : (city.state + (!isSnow ? ` • ${city.record_date}` : ''))}
+                                                {isHof ? city.region : city.state}
                                             </span>
                                         </div>
                                     </td>
@@ -439,7 +440,7 @@ const Leaderboard = ({ dataset, setDataset, theme }) => {
                                                         <span className="font-mono text-slate-400 text-xs">—</span>
                                                     )
                                                 ) : (
-                                                    <span className="font-mono text-blue-900 font-bold text-xs">{city.lowest_windchill}°F</span>
+                                                    <span className="font-mono text-blue-900 font-bold text-xs">{city.record_date}</span>
                                                 )
                                             )}
                                         </div>

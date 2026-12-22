@@ -71,12 +71,12 @@ function App() {
         <div className="banner-content">
           <span className="banner-pill">
             <Icon name="zap" className="btn-icon" />
-            {dataset === 'snow' ? 'Snowfall Watch' : 'Deep Freeze Alert'}
+            {dataset === 'snow' ? 'Snowfall Watch' : 'Season lows'}
           </span>
           <span className="banner-message">
             {dataset === 'snow'
               ? 'Tracking every flake across the frozen frontier'
-              : 'Arctic conditions sweeping the northern states'}
+              : 'Tracking the lowest temperature at each station'}
           </span>
           <span className="banner-source">Updated via NOAA NCEI</span>
         </div>

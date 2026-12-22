@@ -3,7 +3,7 @@ import snowyData from '../../public/data/season_current.json';
 
 const FALLBACK_MESSAGES = [
     '❄️ The Battle Brrr-oyale — tracking every flake across the frozen frontier',
-    '🏔️ Syracuse leads the charge as the snowiest major city in America',
+    '🏔️ Can Syracuse take the lead this winter?',
     '📊 Season stats updated daily via NOAA NCEI weather stations',
     '🥇 Who will claim the Golden Snowball this winter?',
     '🌨️ Lake-effect snow machine is fueled by the Great Lakes',
