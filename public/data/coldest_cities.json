@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T23:52:12.302Z",
+  "last_updated": "2026-12-23T17:55:34.896Z",
   "season_start": "2026-09-01",
   "rankings": [
     {
@@ -80,7 +80,7 @@
       "lowest_temp": 13,
       "record_date": "2026-12-20",
       "rank": 6,
-      "previous_rank": 7
+      "previous_rank": 6
     },
     {
       "id": "watertown_ny",
@@ -93,7 +93,7 @@
       "lowest_temp": 16,
       "record_date": "2026-11-25",
       "rank": 7,
-      "previous_rank": 6
+      "previous_rank": 7
     },
     {
       "id": "jamestown_ny",
