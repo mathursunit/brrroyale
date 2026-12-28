@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T22:49:50.708Z",
+  "last_updated": "2026-12-28T21:32:24.497Z",
   "season_start": "2026-09-01",
   "rankings": [
     {
@@ -10,9 +10,9 @@
         "US_Top10",
         "Snow_Belt"
       ],
-      "observed": "2026-12-16",
+      "observed": "2026-12-25",
       "avg_annual": 77.9,
-      "total_snow": 25.9,
+      "total_snow": 31.2,
       "last_24h": null,
       "rank": 1,
       "previous_rank": 1
@@ -24,27 +24,12 @@
       "tags": [
         "US_Top10"
       ],
-      "observed": "2026-12-16",
+      "observed": "2026-12-25",
       "avg_annual": 108.6,
-      "total_snow": 8.9,
+      "total_snow": 14,
       "last_24h": null,
       "rank": 2,
       "previous_rank": 2
-    },
-    {
-      "id": "marquette_mi",
-      "city": "Marquette",
-      "state": "MI",
-      "tags": [
-        "US_Top10",
-        "Snow_Belt"
-      ],
-      "observed": "2026-12-20",
-      "avg_annual": 141.2,
-      "total_snow": 5.3,
-      "last_24h": null,
-      "rank": 3,
-      "previous_rank": 3
     },
     {
       "id": "binghamton_ny",
@@ -54,43 +39,12 @@
         "NY_Top10",
         "US_Top10"
       ],
-      "observed": "2026-12-16",
+      "observed": "2026-12-25",
       "avg_annual": 86.5,
-      "total_snow": 3.3,
+      "total_snow": 7.8,
       "last_24h": null,
-      "rank": 4,
+      "rank": 3,
       "previous_rank": 4
-    },
-    {
-      "id": "syracuse_ny",
-      "city": "Syracuse",
-      "state": "NY",
-      "tags": [
-        "NY_Top10",
-        "Snow_Belt",
-        "US_Top10"
-      ],
-      "observed": "2026-12-16",
-      "avg_annual": 127.8,
-      "total_snow": 2.1,
-      "last_24h": null,
-      "rank": 5,
-      "previous_rank": 5
-    },
-    {
-      "id": "rochester_ny",
-      "city": "Rochester",
-      "state": "NY",
-      "tags": [
-        "NY_Top10",
-        "US_Top10"
-      ],
-      "observed": "2026-12-16",
-      "avg_annual": 102,
-      "total_snow": 1.1,
-      "last_24h": null,
-      "rank": 6,
-      "previous_rank": 6
     },
     {
       "id": "buffalo_ny",
@@ -101,12 +55,58 @@
         "Snow_Belt",
         "US_Top10"
       ],
-      "observed": "2026-12-16",
+      "observed": "2026-12-25",
       "avg_annual": 95.4,
-      "total_snow": 0,
+      "total_snow": 7.5,
+      "last_24h": null,
+      "rank": 4,
+      "previous_rank": 7
+    },
+    {
+      "id": "marquette_mi",
+      "city": "Marquette",
+      "state": "MI",
+      "tags": [
+        "US_Top10",
+        "Snow_Belt"
+      ],
+      "observed": "2026-12-26",
+      "avg_annual": 141.2,
+      "total_snow": 5.3,
+      "last_24h": null,
+      "rank": 5,
+      "previous_rank": 3
+    },
+    {
+      "id": "syracuse_ny",
+      "city": "Syracuse",
+      "state": "NY",
+      "tags": [
+        "NY_Top10",
+        "Snow_Belt",
+        "US_Top10"
+      ],
+      "observed": "2026-12-25",
+      "avg_annual": 127.8,
+      "total_snow": 4.6,
+      "last_24h": null,
+      "rank": 6,
+      "previous_rank": 5
+    },
+    {
+      "id": "rochester_ny",
+      "city": "Rochester",
+      "state": "NY",
+      "tags": [
+        "NY_Top10",
+        "US_Top10"
+      ],
+      "observed": "2026-12-25",
+      "avg_annual": 102,
+      "total_snow": 4,
       "last_24h": null,
       "rank": 7,
-      "previous_rank": 7
+      "previous_rank": 6
     }
   ],
   "storm_events": []
