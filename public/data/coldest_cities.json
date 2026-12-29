@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T21:32:24.497Z",
+  "last_updated": "2026-12-29T18:53:44.813Z",
   "season_start": "2026-09-01",
   "rankings": [
     {
@@ -27,7 +27,7 @@
       "lowest_temp": -1,
       "record_date": "2026-12-21",
       "rank": 2,
-      "previous_rank": 3
+      "previous_rank": 2
     },
     {
       "id": "anchorage_ak",
@@ -41,7 +41,7 @@
       "lowest_temp": 0,
       "record_date": "2026-12-21",
       "rank": 3,
-      "previous_rank": 4
+      "previous_rank": 3
     },
     {
       "id": "fargo_nd",
@@ -54,7 +54,7 @@
       "lowest_temp": 1,
       "record_date": "2026-12-15",
       "rank": 4,
-      "previous_rank": 2
+      "previous_rank": 4
     },
     {
       "id": "caribou_me",

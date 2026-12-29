@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T21:32:24.497Z",
+  "last_updated": "2026-12-29T18:53:44.813Z",
   "season_start": "2026-09-01",
   "rankings": [
     {
@@ -45,7 +45,7 @@
       "total_snow": 7.5,
       "last_24h": null,
       "rank": 3,
-      "previous_rank": 6
+      "previous_rank": 3
     },
     {
       "id": "auburn_ny",
@@ -59,7 +59,7 @@
       "total_snow": 4.8,
       "last_24h": null,
       "rank": 4,
-      "previous_rank": 3
+      "previous_rank": 4
     },
     {
       "id": "syracuse_ny",
@@ -75,7 +75,7 @@
       "total_snow": 4.6,
       "last_24h": null,
       "rank": 5,
-      "previous_rank": 4
+      "previous_rank": 5
     },
     {
       "id": "rochester_ny",
@@ -90,7 +90,7 @@
       "total_snow": 4,
       "last_24h": null,
       "rank": 6,
-      "previous_rank": 5
+      "previous_rank": 6
     },
     {
       "id": "jamestown_ny",
