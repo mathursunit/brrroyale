@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T18:29:56.309Z",
+  "last_updated": "2026-12-31T00:29:32.140Z",
   "season_start": "2026-09-01",
   "rankings": [
     {
@@ -10,7 +10,7 @@
         "US_Top10",
         "Snow_Belt"
       ],
-      "observed": "2026-12-25",
+      "observed": "2026-12-27",
       "avg_annual": 77.9,
       "total_snow": 31.2,
       "last_24h": null,
@@ -24,7 +24,7 @@
       "tags": [
         "US_Top10"
       ],
-      "observed": "2026-12-26",
+      "observed": "2026-12-27",
       "avg_annual": 108.6,
       "total_snow": 14,
       "last_24h": null,
@@ -39,7 +39,7 @@
         "NY_Top10",
         "US_Top10"
       ],
-      "observed": "2026-12-26",
+      "observed": "2026-12-27",
       "avg_annual": 86.5,
       "total_snow": 7.8,
       "last_24h": null,
@@ -55,7 +55,7 @@
         "Snow_Belt",
         "US_Top10"
       ],
-      "observed": "2026-12-26",
+      "observed": "2026-12-27",
       "avg_annual": 95.4,
       "total_snow": 7.5,
       "last_24h": null,
@@ -70,7 +70,7 @@
         "US_Top10",
         "Snow_Belt"
       ],
-      "observed": "2026-12-26",
+      "observed": "2026-12-27",
       "avg_annual": 141.2,
       "total_snow": 5.3,
       "last_24h": null,
@@ -86,7 +86,7 @@
         "Snow_Belt",
         "US_Top10"
       ],
-      "observed": "2026-12-26",
+      "observed": "2026-12-27",
       "avg_annual": 127.8,
       "total_snow": 4.6,
       "last_24h": null,
@@ -101,7 +101,7 @@
         "NY_Top10",
         "US_Top10"
       ],
-      "observed": "2026-12-26",
+      "observed": "2026-12-27",
       "avg_annual": 102,
       "total_snow": 4,
       "last_24h": null,
