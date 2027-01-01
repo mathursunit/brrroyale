@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T18:50:25.893Z",
+  "last_updated": "2027-01-01T00:44:18.100Z",
   "season_start": "2026-09-01",
   "rankings": [
     {
@@ -24,12 +24,26 @@
         "NY_Top10",
         "US_Top10"
       ],
-      "observed": "2026-12-27",
+      "observed": "2026-12-28",
       "avg_annual": 86.5,
-      "total_snow": 7.8,
+      "total_snow": 8.6,
       "last_24h": null,
       "rank": 2,
       "previous_rank": 2
+    },
+    {
+      "id": "auburn_ny",
+      "city": "Auburn",
+      "state": "NY",
+      "tags": [
+        "NY_Top10"
+      ],
+      "observed": "2026-12-29",
+      "avg_annual": 109.4,
+      "total_snow": 8.6,
+      "last_24h": null,
+      "rank": 3,
+      "previous_rank": 4
     },
     {
       "id": "buffalo_ny",
@@ -40,26 +54,12 @@
         "Snow_Belt",
         "US_Top10"
       ],
-      "observed": "2026-12-27",
+      "observed": "2026-12-28",
       "avg_annual": 95.4,
       "total_snow": 7.5,
       "last_24h": null,
-      "rank": 3,
-      "previous_rank": 3
-    },
-    {
-      "id": "auburn_ny",
-      "city": "Auburn",
-      "state": "NY",
-      "tags": [
-        "NY_Top10"
-      ],
-      "observed": "2026-12-28",
-      "avg_annual": 109.4,
-      "total_snow": 4.8,
-      "last_24h": null,
       "rank": 4,
-      "previous_rank": 4
+      "previous_rank": 3
     },
     {
       "id": "syracuse_ny",
@@ -70,7 +70,7 @@
         "Snow_Belt",
         "US_Top10"
       ],
-      "observed": "2026-12-27",
+      "observed": "2026-12-28",
       "avg_annual": 127.8,
       "total_snow": 4.6,
       "last_24h": null,
@@ -85,9 +85,9 @@
         "NY_Top10",
         "US_Top10"
       ],
-      "observed": "2026-12-27",
+      "observed": "2026-12-28",
       "avg_annual": 102,
-      "total_snow": 4,
+      "total_snow": 4.4,
       "last_24h": null,
       "rank": 6,
       "previous_rank": 6
@@ -99,7 +99,7 @@
       "tags": [
         "NY_Top10"
       ],
-      "observed": "2026-12-28",
+      "observed": "2026-12-29",
       "avg_annual": 98.4,
       "total_snow": 1,
       "last_24h": null,
