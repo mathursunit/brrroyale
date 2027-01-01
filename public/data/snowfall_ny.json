@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T00:44:18.100Z",
+  "last_updated": "2027-01-01T18:53:18.346Z",
   "season_start": "2026-09-01",
   "rankings": [
     {
@@ -43,7 +43,7 @@
       "total_snow": 8.6,
       "last_24h": null,
       "rank": 3,
-      "previous_rank": 4
+      "previous_rank": 3
     },
     {
       "id": "buffalo_ny",
@@ -59,7 +59,7 @@
       "total_snow": 7.5,
       "last_24h": null,
       "rank": 4,
-      "previous_rank": 3
+      "previous_rank": 4
     },
     {
       "id": "syracuse_ny",
