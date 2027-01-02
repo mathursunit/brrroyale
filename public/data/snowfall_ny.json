@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T00:45:17.439Z",
+  "last_updated": "2027-01-02T17:26:20.065Z",
   "season_start": "2026-09-01",
   "rankings": [
     {
@@ -74,7 +74,7 @@
       "total_snow": 5.8,
       "last_24h": null,
       "rank": 5,
-      "previous_rank": 6
+      "previous_rank": 5
     },
     {
       "id": "syracuse_ny",
@@ -90,7 +90,7 @@
       "total_snow": 4.6,
       "last_24h": null,
       "rank": 6,
-      "previous_rank": 5
+      "previous_rank": 6
     },
     {
       "id": "jamestown_ny",
