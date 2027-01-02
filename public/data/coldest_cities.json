@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T18:53:18.346Z",
+  "last_updated": "2027-01-02T00:45:17.439Z",
   "season_start": "2026-09-01",
   "rankings": [
     {
@@ -9,7 +9,7 @@
       "tags": [
         "Coldest_Cities"
       ],
-      "observed": "2026-12-27",
+      "observed": "2026-12-28",
       "lowest_temp": -32,
       "record_date": "2026-12-21",
       "rank": 1,
@@ -23,7 +23,7 @@
         "Coldest_Cities",
         "US_Top50"
       ],
-      "observed": "2026-12-28",
+      "observed": "2026-12-29",
       "lowest_temp": -3,
       "record_date": "2026-12-27",
       "rank": 2,
@@ -37,7 +37,7 @@
         "US_Top10",
         "Snow_Belt"
       ],
-      "observed": "2026-12-27",
+      "observed": "2026-12-29",
       "lowest_temp": 0,
       "record_date": "2026-12-21",
       "rank": 3,
@@ -50,7 +50,7 @@
       "tags": [
         "Coldest_Cities"
       ],
-      "observed": "2026-12-28",
+      "observed": "2026-12-29",
       "lowest_temp": 1,
       "record_date": "2026-12-15",
       "rank": 4,
@@ -63,7 +63,7 @@
       "tags": [
         "US_Top10"
       ],
-      "observed": "2026-12-28",
+      "observed": "2026-12-29",
       "lowest_temp": 4,
       "record_date": "2026-12-23",
       "rank": 5,
@@ -89,7 +89,7 @@
       "tags": [
         "NY_Top10"
       ],
-      "observed": "2026-12-28",
+      "observed": "2026-12-29",
       "lowest_temp": 16,
       "record_date": "2026-11-25",
       "rank": 7,
@@ -102,7 +102,7 @@
       "tags": [
         "NY_Top10"
       ],
-      "observed": "2026-12-29",
+      "observed": "2026-12-30",
       "lowest_temp": 18,
       "record_date": "2026-11-25",
       "rank": 8,
@@ -130,7 +130,7 @@
         "NY_Top10",
         "US_Top10"
       ],
-      "observed": "2026-12-28",
+      "observed": "2026-12-29",
       "lowest_temp": 20,
       "record_date": "2026-11-25",
       "rank": 10,
@@ -144,7 +144,7 @@
         "NY_Top10",
         "US_Top10"
       ],
-      "observed": "2026-12-28",
+      "observed": "2026-12-29",
       "lowest_temp": 21,
       "record_date": "2026-11-25",
       "rank": 11,
@@ -157,7 +157,7 @@
       "tags": [
         "NY_Top10"
       ],
-      "observed": "2026-12-29",
+      "observed": "2026-12-30",
       "lowest_temp": 21,
       "record_date": "2026-11-25",
       "rank": 12,
@@ -172,7 +172,7 @@
         "Snow_Belt",
         "US_Top10"
       ],
-      "observed": "2026-12-28",
+      "observed": "2026-12-29",
       "lowest_temp": 24,
       "record_date": "2026-11-25",
       "rank": 13,
@@ -187,7 +187,7 @@
         "Snow_Belt",
         "US_Top10"
       ],
-      "observed": "2026-12-28",
+      "observed": "2026-12-29",
       "lowest_temp": 24,
       "record_date": "2026-11-25",
       "rank": 14,
